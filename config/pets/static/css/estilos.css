@@ -1,0 +1,23 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 18px;
+    background-color: mediumspringgreen;
+
+}
+
+nav a {
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+h3 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
+p {
+    color: darkred;
+}

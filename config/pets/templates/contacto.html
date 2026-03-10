@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block contenido %}
+<!--Inicia contenido del contacto-->
+<div class="container bg-body-tertiary mt-3">
+    <h1>Tele-Pets.cl</h1>
+    <p>¡Consulta por nuestros servicios a distancia o domicilio</p>
+    <form method="post">
+        {% csrf_token %}
+
+        <label for="rut">RUT:</label>
+        <input type="text" name="rut" class="form-control" placeholder="11111111-1">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" class="form-control" placeholder="Tú nombre">
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea name="mensaje" class="form-control" placeholder="Tú mensaje"></textarea>
+
+        <label for="categoria">Mascota:</label>
+        <select name="categoria" class="form-control">
+            {% for categoria in categorias %}
+            <option value="{{ categoria.nombre }}">{{ categoria.nombre }}</option>
+            {% endfor %}
+        </select>
+        <hr>
+        <label for="servicio">Servicio:</label>
+        <select name="servicio" class="form-control">
+            {% for servicio in servicios %}
+            <option value="{{ servicio.descripcion }}">{{ servicio.descripcion }}</option>
+            {% endfor %}
+        </select>
+
+        <button type="submit" class="btn btn-primary mt-2">Consultar</button>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,107 @@
+{% extends 'base.html' %}
+{% load static%}
+{% block contenido %}
+<h4>Bienvenidos a Tele-Pets.cl Veterinaria</h4>
+<p>Servicio a distancia para atender a su mascota y regalones peludos </p>
+<div class="container text-center">
+    <!--Carrusel bootstrap-->
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="300">
+                <img src="{% static 'img/carr-01.jpg' %}" class="d-block w-50" alt="Caninos">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="{% static 'img/carr-02.jpg' %}" class="d-block w-50" alt="Felinos">
+            </div>
+            <div class="carousel-item">
+                <img src="{% static 'img/carr-03.jpg' %}" class="d-block w-50" alt="Aves">
+            </div>
+            <div class="carousel-item">
+                <img src="{% static 'img/carr-04.jpg' %}" class="d-block w-50" alt="Reptiles">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+    <!--Fin Carrusel-->
+</div>
+<div class="row row-cols-1 row-cols-md-2 g-4">
+    <!--Tarjetas bootstrap-->
+    <!--Tarjeta Caninos-->
+    <div class="card mb-3" style="max-width: 540px;">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="{% static 'img/tar-01.jpg' %}" class="img-fluid rounded-start" alt="Caninos">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">Caninos</h5>
+                    <p class="card-text">Atendemos a tú mejor amigo</p>
+                    <p class="card-text"><small class="text-body-secondary">Veterinario especialistas en Caninos</small>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Tarjeta 2 Felinos-->
+    <div class="card mb-3" style="max-width: 540px;">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="{% static 'img/tar-02.jpg' %}" class="img-fluid rounded-start" alt="Caninos">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">Caninos</h5>
+                    <p class="card-text">Atendemos a tú Michi</p>
+                    <p class="card-text"><small class="text-body-secondary">Veterinario especialistas en Felinos</small>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Tarjeta 3 Aves-->
+    <div class="card mb-3" style="max-width: 540px;">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="{% static 'img/tar-03.jpg' %}" class="img-fluid rounded-start" alt="Caninos">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">Caninos</h5>
+                    <p class="card-text">Atendemos al amigo volador</p>
+                    <p class="card-text"><small class="text-body-secondary">Veterinario especialistas en Aves</small>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Tarjeta 4 Reptiles-->
+    <div class="card mb-3" style="max-width: 540px;">
+        <div class="row g-0">
+            <div class="col-md-4">
+                <img src="{% static 'img/tar-04.jpg' %}" class="img-fluid rounded-start" alt="Caninos">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">Caninos</h5>
+                    <p class="card-text">Atendemos a tú amigo frio</p>
+                    <p class="card-text"><small class="text-body-secondary">Veterinario especialistas en
+                            Reptiles</small>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Fin Tarjetas-->
+</div>
+
+{% endblock %}

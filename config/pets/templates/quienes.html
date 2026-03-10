@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+{% block contenido %}
+{% load static %}
+<div class="container text-center">
+    <h1>Quienes somos</h1>
+    <p>Somos una Veterinaria a distancia para ayudar en emergencias</p>
+    <img src="{% static 'img/quienes_somos.jpg' %}" width="400">
+    <br>
+</div>
+
+<!--Acordéon Visión/Mision/Valores-->
+<div class="accordion mt-5" id="accordionPanelsStayOpenExample">
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+                aria-controls="panelsStayOpen-collapseOne">
+                Misión
+            </button>
+        </h2>
+        <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+                <strong>Nuestra Misión</strong>
+                Brindar atención y orientación veterinaria remota confiable, rápida y accesible, apoyando a los tutores
+                de mascotas en la prevención, detección temprana y seguimiento de la salud de sus animales, mediante
+                herramientas digitales y profesionales capacitados.
+            </div>
+        </div>
+    </div>
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                aria-controls="panelsStayOpen-collapseTwo">
+                Visión
+            </button>
+        </h2>
+        <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+            <div class="accordion-body">
+                <strong>La visón de Tele-pets.cl</strong>
+                Ser una plataforma veterinaria líder en telemedicina que facilite el acceso oportuno a orientación
+                profesional para el cuidado de caninos, felinos, aves y reptiles, mejorando el bienestar animal mediante
+                tecnología, conocimiento clínico y educación para los tutores.
+            </div>
+        </div>
+    </div>
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false"
+                aria-controls="panelsStayOpen-collapseThree">
+                Valores
+            </button>
+        </h2>
+        <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+            <div class="accordion-body">
+                <li>Bienestar animal: priorizar siempre la salud y calidad de vida de los animales.</li>
+
+                <li>Responsabilidad profesional: actuar con ética, rigor clínico y respeto por las buenas prácticas
+                    veterinarias.</li>
+
+                <li>Accesibilidad: facilitar el acceso a orientación veterinaria sin barreras geográficas.</li>
+
+                <li>Educación: promover el conocimiento y la tenencia responsable de mascotas.</li>
+
+                <li>Innovación: utilizar tecnología para mejorar la atención y el seguimiento de los pacientes.</li>
+
+                <li>Confianza: construir relaciones transparentes y seguras con los tutores de mascotas.</li>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Fin acordéon-->
+{% endblock %}

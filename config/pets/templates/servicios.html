@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block contenido %}
+
+
+<h3>Valores de Atención Veterinaria según mascota</h3>
+<div class="container row-cols-2 row-cols-md-2">
+
+    {% for servicio in servicios %}
+    <!--TARJETA SERVICIOS-->
+    <div class="card">
+        <h4 class="card-header">{{ servicio.categoria }}</h4>
+        <div class="card-body">
+            <h5 class="card-title">{{ servicio.nombre }}</h5>
+            <h5 class="card-title">{{ servicio.descripcion }}</h5>
+            {% if es_usuario %}
+            <b class="card-text text-success">${{ servicio.precio_dscto }}</b>
+            {% else %}
+            <b class="card-text text-success">${{ servicio.precio }}</b>
+            {% endif%}
+        </div>
+    </div>
+    <hr>
+    <!--FIN TARJETA SERVICIOS-->
+    {% endfor %}
+</div>
+
+{% endblock %}
